@@ -1,20 +1,20 @@
 {
-  "name": "cabarchive",
-  "package": "cabarchive",
-  "version": "1.0.0",
-  "title": "مكتبة cabarchive — مكتبة cabarchive للغة APL للغة APL",
-  "description": "مكتبة cabarchive للغة APL. كلمات عربية للغة APL تلف حزمة cabarchive.",
-  "entry": "cabarchive_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cabarchive"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cabarchive"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cabarchive"
+ "name": "cabarchive",
+ "package": "cabarchive",
+ "version": "1.0.0",
+ "title": "مكتبة cabarchive للغة APL",
+ "description": "مكتبة cabarchive للغة APL. كلمات عربية للغة APL تلف حزمة cabarchive.",
+ "entry": "cabarchive_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cabarchive"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cabarchive"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cabarchive"
 }
