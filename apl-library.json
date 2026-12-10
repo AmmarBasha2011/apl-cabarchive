@@ -3,7 +3,7 @@
  "package": "cabarchive",
  "version": "1.0.0",
  "title": "مكتبة cabarchive للغة APL",
- "description": "مكتبة cabarchive للغة APL. كلمات عربية للغة APL تلف حزمة cabarchive.",
+ "description": "إنشاء ملفات cab واستخراجها بأسماء عربية: تحليل الأرشيف وإيجاد ملفاته.",
  "entry": "cabarchive_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
